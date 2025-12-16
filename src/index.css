@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600;800&display=swap");
+
+@theme {
+  --color-apex-red: #d90429;
+  --color-apex-red-dark: #9b2226;
+  --color-apex-black: #0a0a0a;
+  --color-apex-gray: #1a1a1a;
+  --font-heading: "Anton", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+body::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  background-color: #0a0a0a;
+  color: white;
+  margin: 0;
+}
+
+.text-stroke-red {
+  -webkit-text-stroke: 1px #d90429;
+  color: transparent;
+}
+
+.input-underline {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  transition: all 0.3s;
+}
+
+.input-underline:focus {
+  border-bottom: 1px solid #d90429;
+  outline: none;
+}
